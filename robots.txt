@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://officina-vellaro.tw1.ru/sitemap.xml

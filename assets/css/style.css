@@ -57,7 +57,7 @@ nav a:hover { text-decoration: underline; }
 .section { padding-block: var(--section); }
 .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; margin: clamp(1.3rem, 3vw, 2.65rem) 0 0; padding: 0; list-style: none; }
 .service-grid li { display: grid; min-width: 0; align-content: start; gap: .7rem; padding: clamp(1rem, 2.2vw, 1.7rem); border: 1px solid var(--rule); }
-.service-grid .service-main { grid-column: 1 / -1; grid-template-columns: minmax(4rem, .15fr) minmax(0, 1fr); align-items: center; background: var(--surface); }
+.service-grid .service-main { grid-column: 1 / -1; grid-template-columns: max-content minmax(0, 1fr); column-gap: 1.75rem; align-items: center; background: var(--surface); }
 .service-grid .service-main h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
 .service-grid p { margin-top: .4rem; max-width: 66ch; color: var(--muted); font-size: .9rem; }
 .service-mark { display: flex; align-items: center; gap: .7rem; color: var(--bronze); font-size: .78rem; font-weight: 650; }

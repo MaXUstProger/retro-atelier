@@ -22,7 +22,7 @@
 .mobile-preview h2 { font-size: clamp(1.95rem, 7vw, 2.4rem); }
 .mobile-preview h3 { font-size: 1.25rem; }
 .mobile-preview .lead { font-size: 1rem; }
-.mobile-preview .hero-art { aspect-ratio: 4 / 3; }
+.mobile-preview .image .hero-photo { aspect-ratio: 4 / 3; object-position: center 58%; }
 .mobile-preview .atelier,
 .mobile-preview .contact { gap: 1.5rem; }
 .mobile-preview .section-head { align-items: start; flex-direction: column; }

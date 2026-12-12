@@ -23,8 +23,17 @@
     function renderPosition() {
       const index = closestIndex();
       const controlIndex = requestedIndex ?? index;
-      previous.disabled = controlIndex === 0;
-      next.disabled = controlIndex === positions.length - 1;
+      const atStart = controlIndex === 0;
+      const atEnd = controlIndex === positions.length - 1;
+      const focusTarget = atStart && previous.matches(':focus-visible')
+        ? (atEnd ? track : next)
+        : atEnd && next.matches(':focus-visible')
+          ? (atStart ? track : previous)
+          : null;
+      previous.disabled = atStart;
+      next.disabled = atEnd;
+      // Keep keyboard focus in the carousel when its current control becomes disabled.
+      focusTarget?.focus({ preventScroll: true });
       const message = `Позиция ${index + 1} из ${positions.length}`;
       if (status.textContent !== message) {
         status.textContent = message;

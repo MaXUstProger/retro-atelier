@@ -4,7 +4,7 @@
 **Период основных работ:** 10–12 декабря 2026 г.  
 **Статус:** сайт разработан, опубликован и принят руководителем; CI/CD ещё не настроен.  
 **Сайт:** https://officina-vellaro.tw1.ru/  
-**Репозиторий:** https://github.com/MaXUstProger/retro-atelier (приватный на этапе разработки).  
+**Репозиторий:** https://github.com/MaXUstProger/retro-atelier.  
 **Локальный проект:** `E:\Projects\retro-atelier`.
 
 ## Как читать документ

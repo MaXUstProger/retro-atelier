@@ -17,12 +17,14 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check required files
-        run: |
-          test -f index.html
-          test -f assets/css/style.css
-          test -f assets/js/main.js
-          test -f favicon.svg
-          test -f robots.txt
-          test -f sitemap.xml
-          echo "All required files exist"
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Check JavaScript syntax
+        run: node --check assets/js/main.js
+
+      - name: Check site files and metadata
+        run: node scripts/check-site.js

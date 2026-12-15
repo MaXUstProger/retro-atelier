@@ -1,0 +1,28 @@
+name: Site CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-site:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Check required files
+        run: |
+          test -f index.html
+          test -f assets/css/style.css
+          test -f assets/js/main.js
+          test -f favicon.svg
+          test -f robots.txt
+          test -f sitemap.xml
+          echo "All required files exist"
